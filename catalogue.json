@@ -84,7 +84,7 @@
         "mat": "lingot",
         "nom": "Lingot d'Acier",
         "revente": 25,
-        "cout": 12.9,
+        "cout": 11.1,
         "ing": "3 Corindon brut + 3 Minerai de fer + 6 Charbon"
     },
     {
@@ -100,7 +100,7 @@
         "mat": "lingot",
         "nom": "Lingot d'Argent",
         "revente": 30,
-        "cout": 15,
+        "cout": 13.2,
         "ing": "6 Minerai d'argent + 6 Charbon"
     },
     {
@@ -108,7 +108,7 @@
         "mat": "lingot",
         "nom": "Lingot d'Or",
         "revente": 30,
-        "cout": 15,
+        "cout": 13.2,
         "ing": "6 Minerai d'or + 6 Charbon"
     },
     {
@@ -116,7 +116,7 @@
         "mat": "lingot",
         "nom": "Lingot d'Orichalque",
         "revente": 100,
-        "cout": 46.2,
+        "cout": 44.4,
         "ing": "6 Minerai d'orichalque + 6 Briquettes de charbon"
     },
     {
@@ -124,7 +124,7 @@
         "mat": "lingot",
         "nom": "Lingot de Pierre de lune",
         "revente": 200,
-        "cout": 94.2,
+        "cout": 92.4,
         "ing": "6 Pierre de lune brut + 6 Briquettes de charbon"
     },
     {
@@ -388,7 +388,7 @@
         "mat": "acier",
         "nom": "Arc de Chasse",
         "revente": 65,
-        "cout": 33.5,
+        "cout": 29.9,
         "ing": "2 Lingots d'acier + 8 Petits Bois + 2 Bandes de Cuir + Cuir"
     },
     {
@@ -396,7 +396,7 @@
         "mat": "acier",
         "nom": "Dague en Acier",
         "revente": 45,
-        "cout": 20.55,
+        "cout": 18.75,
         "ing": "1 Lingot d'Acier + 1 Bandes de Cuir + 1 Lingot de Fer"
     },
     {
@@ -404,7 +404,7 @@
         "mat": "acier",
         "nom": "Espadon en Acier",
         "revente": 140,
-        "cout": 67.65,
+        "cout": 60.45,
         "ing": "4 Lingot d'Acier + 3 Bandes de Cuir + 2 Lingot de Fer"
     },
     {
@@ -412,7 +412,7 @@
         "mat": "acier",
         "nom": "Flèche en Acier x80",
         "revente": 15,
-        "cout": 13.3,
+        "cout": 11.5,
         "ing": "1 Petit Bois + 1 Lingot d'Acier"
     },
     {
@@ -420,7 +420,7 @@
         "mat": "acier",
         "nom": "Hache en Acier",
         "revente": 80,
-        "cout": 34.2,
+        "cout": 30.6,
         "ing": "2 Lingot d'Acier + 2 Bandes de Cuir + 1 Lingot de Fer"
     },
     {
@@ -428,7 +428,7 @@
         "mat": "acier",
         "nom": "Hache de guerre en Acier",
         "revente": 130,
-        "cout": 60,
+        "cout": 52.8,
         "ing": "4 Lingot d'Acier + 2 Bandes de Cuir + 1 Lingot de Fer"
     },
     {
@@ -436,7 +436,7 @@
         "mat": "acier",
         "nom": "Marteau en Acier",
         "revente": 130,
-        "cout": 60.75,
+        "cout": 53.55,
         "ing": "4 Lingot d'Acier + 3 Bandes de Cuir + 1 Lingot de Fer"
     },
     {
@@ -444,7 +444,7 @@
         "mat": "acier",
         "nom": "Masse en Acier",
         "revente": 90,
-        "cout": 46.35,
+        "cout": 40.95,
         "ing": "3 Lingot d'Acier + 1 Bandes de Cuir + 1 Lingot de Fer"
     },
     {
@@ -452,7 +452,7 @@
         "mat": "acier",
         "nom": "Épée en Acier",
         "revente": 80,
-        "cout": 33.45,
+        "cout": 29.85,
         "ing": "2 Lingot d'Acier + 1 Bandes de Cuir + 1 Lingot de Fer"
     },
     {
@@ -460,7 +460,7 @@
         "mat": "commun",
         "nom": "Arc Commun",
         "revente": 80,
-        "cout": 39.45,
+        "cout": 34.05,
         "ing": "3 Lingots acier + 1 Bande de cuir"
     },
     {
@@ -500,7 +500,7 @@
         "mat": "altmer",
         "nom": "Arc Elfique",
         "revente": 750,
-        "cout": 321.6,
+        "cout": 318,
         "ing": "2 Lingots de pierre de Lune + 1 Lingot de vif-argent"
     },
     {
@@ -508,7 +508,7 @@
         "mat": "altmer",
         "nom": "Flèches Elfique",
         "revente": 100,
-        "cout": 94.6,
+        "cout": 92.8,
         "ing": "1 Petit bois + 1 Lingots de pierre de Lune"
     },
     {
@@ -516,7 +516,7 @@
         "mat": "altmer",
         "nom": "Dague Elfique",
         "revente": 350,
-        "cout": 235.05,
+        "cout": 233.25,
         "ing": "1 Lingots de pierre de Lune + 1 Lingot de vif-argent + 1 Lingot de fer + 1 Bande de cuir"
     },
     {
@@ -524,7 +524,7 @@
         "mat": "altmer",
         "nom": "Épée Elfique",
         "revente": 500,
-        "cout": 235.05,
+        "cout": 233.25,
         "ing": "1 Lingots de pierre de Lune + 1 Lingot de vif-argent + 1 Lingot de fer + 1 Bande de cuir"
     },
     {
@@ -532,7 +532,7 @@
         "mat": "altmer",
         "nom": "Espadon Elfique",
         "revente": 1000,
-        "cout": 337.65,
+        "cout": 334.05,
         "ing": "2 Lingots de pierre de Lune + 1 Lingot de vif-argent + 2 Lingot de fer + 3 Bande de cuir"
     },
     {
@@ -540,7 +540,7 @@
         "mat": "altmer",
         "nom": "Hache Elfique",
         "revente": 500,
-        "cout": 235.8,
+        "cout": 234,
         "ing": "1 Lingots de pierre de Lune + 1 Lingot de vif-argent + 1 Lingot de fer + 2 Bande de cuir"
     },
     {
@@ -548,7 +548,7 @@
         "mat": "altmer",
         "nom": "Hache de guerre Elfique",
         "revente": 1000,
-        "cout": 336.9,
+        "cout": 333.3,
         "ing": "2 Lingots de pierre de Lune + 1 Lingot de vif-argent + 2 Lingot de fer + 2 Bande de cuir"
     },
     {
@@ -556,7 +556,7 @@
         "mat": "altmer",
         "nom": "Masse Elfique",
         "revente": 600,
-        "cout": 329.25,
+        "cout": 325.65,
         "ing": "2 Lingots de pierre de Lune + 1 Lingot de vif-argent + 1 Lingot de fer + 1 Bande de cuir"
     },
     {
@@ -564,7 +564,7 @@
         "mat": "altmer",
         "nom": "Marteau Elfique",
         "revente": 1000,
-        "cout": 337.65,
+        "cout": 334.05,
         "ing": "2 Lingots de pierre de Lune + 1 Lingot de vif-argent + 2 Lingot de fer + 3 Bande de cuir"
     },
     {
@@ -572,7 +572,7 @@
         "mat": "bosmer",
         "nom": "Arc Bosmer",
         "revente": 750,
-        "cout": 321.6,
+        "cout": 318,
         "ing": "2 Lingots de pierre de Lune + 1 Lingot de vif-argent"
     },
     {
@@ -580,7 +580,7 @@
         "mat": "bosmer",
         "nom": "Lame Bosmer",
         "revente": 500,
-        "cout": 235.05,
+        "cout": 233.25,
         "ing": "1 Lingots de pierre de Lune + 1 Lingot de vif-argent + 1 Lingot de fer + 1 Bande de cuir"
     },
     {
@@ -588,7 +588,7 @@
         "mat": "orichalque",
         "nom": "Arc Orc",
         "revente": "À définir",
-        "cout": 99.3,
+        "cout": 95.7,
         "ing": "1 Lingot fer + 2 Lingots d'orichalque"
     },
     {
@@ -596,7 +596,7 @@
         "mat": "orichalque",
         "nom": "Dague Orc",
         "revente": "À définir",
-        "cout": 53.85,
+        "cout": 52.05,
         "ing": "1 Lingot fer + 1 Lingot d'orichalque + 1 Bande de cuir"
     },
     {
@@ -604,7 +604,7 @@
         "mat": "orichalque",
         "nom": "Espadon Orc",
         "revente": "À définir",
-        "cout": 200.85,
+        "cout": 193.65,
         "ing": "2 Lingots fer + 4 Lingots d'orichalque + 3 Bandes de cuir"
     },
     {
@@ -612,7 +612,7 @@
         "mat": "orichalque",
         "nom": "Flèche Orc x20",
         "revente": "À définir",
-        "cout": 46.6,
+        "cout": 44.8,
         "ing": "1 Lingot d'orichalque + 1 Petit bois"
     },
     {
@@ -620,7 +620,7 @@
         "mat": "orichalque",
         "nom": "Hache d'arme Orc",
         "revente": "À définir",
-        "cout": 193.2,
+        "cout": 186,
         "ing": "1 Lingot fer + 4 Lingots d'orichalque + 2 Bandes de cuir"
     },
     {
@@ -628,7 +628,7 @@
         "mat": "orichalque",
         "nom": "Hache de guerre Orc",
         "revente": "À définir",
-        "cout": 100.8,
+        "cout": 97.2,
         "ing": "1 Lingot fer + 2 Lingots d'orichalque + 2 Bandes de cuir"
     },
     {
@@ -636,7 +636,7 @@
         "mat": "orichalque",
         "nom": "Marteau Orc",
         "revente": "À définir",
-        "cout": 193.95,
+        "cout": 186.75,
         "ing": "1 Lingot fer + 4 Lingots d'orichalque + 3 Bandes de cuir"
     },
     {
@@ -644,7 +644,7 @@
         "mat": "orichalque",
         "nom": "Masse Orc",
         "revente": "À définir",
-        "cout": 146.25,
+        "cout": 140.85,
         "ing": "1 Lingot fer + 3 Lingots d'orichalque + 1 Bande de cuir"
     },
     {
@@ -652,7 +652,7 @@
         "mat": "orichalque",
         "nom": "Épée Orc",
         "revente": "À définir",
-        "cout": 100.05,
+        "cout": 96.45,
         "ing": "1 Lingot fer + 2 Lingots d'orichalque + 1 Bande de cuir"
     },
     {
@@ -780,7 +780,7 @@
         "mat": "verre",
         "nom": "Arc de verre",
         "revente": "À définir",
-        "cout": 9144.6,
+        "cout": 9142.8,
         "ing": "1 Lingot de Pierre de lune + 2 Lingot de Malachite"
     },
     {
@@ -788,7 +788,7 @@
         "mat": "verre",
         "nom": "Dague de verre",
         "revente": "À définir",
-        "cout": 4620.15,
+        "cout": 4618.35,
         "ing": "1 Lingot de Pierre de lune + 1 Lingot de Malachite + 1 Bande de cuir"
     },
     {
@@ -796,7 +796,7 @@
         "mat": "verre",
         "nom": "Espadon de verre",
         "revente": "À définir",
-        "cout": 9241.05,
+        "cout": 9237.45,
         "ing": "2 Lingot de Pierre de lune + 2 Lingot de Malachite + 3 Bandes de cuir"
     },
     {
@@ -812,7 +812,7 @@
         "mat": "verre",
         "nom": "Hache a 2 mains de Verre",
         "revente": "À définir",
-        "cout": 9240.3,
+        "cout": 9236.7,
         "ing": "2 Lingot de Pierre de lune + 2 Lingot de Malachite + 2 Bandes de cuir"
     },
     {
@@ -820,7 +820,7 @@
         "mat": "verre",
         "nom": "Hache de verre",
         "revente": "À définir",
-        "cout": 4620.9,
+        "cout": 4619.1,
         "ing": "1 Lingot de Pierre de lune + 1 Lingot de Malachite + 2 Bandes de cuir"
     },
     {
@@ -828,7 +828,7 @@
         "mat": "verre",
         "nom": "Marteau de verre",
         "revente": "À définir",
-        "cout": 13766.25,
+        "cout": 13762.65,
         "ing": "2 Lingot de Pierre de lune + 3 Lingot de Malachite + 3 Bandes de cuir"
     },
     {
@@ -836,7 +836,7 @@
         "mat": "verre",
         "nom": "Masse de verre",
         "revente": "À définir",
-        "cout": 9145.35,
+        "cout": 9143.55,
         "ing": "1 Lingot de Pierre de lune + 2 Lingot de Malachite + 1 Bande de cuir"
     },
     {
@@ -844,7 +844,7 @@
         "mat": "verre",
         "nom": "Épée de verre",
         "revente": "À définir",
-        "cout": 4620.15,
+        "cout": 4618.35,
         "ing": "1 Lingot de Pierre de lune + 1 Lingot de Malachite + 1 Bande de cuir"
     },
     {
@@ -1100,7 +1100,7 @@
         "mat": "acier",
         "nom": "Casque en Acier",
         "revente": 80,
-        "cout": 34.2,
+        "cout": 30.6,
         "ing": "1 Lingot fer + 2 Lingots acier + 2 Bandes de cuir"
     },
     {
@@ -1108,7 +1108,7 @@
         "mat": "acier",
         "nom": "Armure en Acier",
         "revente": 120,
-        "cout": 60.75,
+        "cout": 53.55,
         "ing": "1 Lingot fer + 4 Lingots acier + 3 Bandes de cuir"
     },
     {
@@ -1116,7 +1116,7 @@
         "mat": "acier",
         "nom": "Gants en Acier",
         "revente": 80,
-        "cout": 34.2,
+        "cout": 30.6,
         "ing": "1 Lingot fer + 2 Lingots acier + 2 Bandes de cuir"
     },
     {
@@ -1124,7 +1124,7 @@
         "mat": "acier",
         "nom": "Bottes en Acier",
         "revente": 90,
-        "cout": 47.1,
+        "cout": 41.7,
         "ing": "1 Lingot fer + 3 Lingots acier + 2 Bandes de cuir"
     },
     {
@@ -1132,7 +1132,7 @@
         "mat": "acier",
         "nom": "Bouclier en Acier",
         "revente": 100,
-        "cout": 46.35,
+        "cout": 40.95,
         "ing": "1 Lingots fer + 3 Lingots d'acier + 1 Bande de cuir"
     },
     {
@@ -1196,7 +1196,7 @@
         "mat": "altmer",
         "nom": "Armure Elfique",
         "revente": 900,
-        "cout": 388.95,
+        "cout": 381.75,
         "ing": "4 Lingots de Pierre de Lune + 1 Lingot de fer + 1 Cuir + 3 Bandes de cuir"
     },
     {
@@ -1204,7 +1204,7 @@
         "mat": "altmer",
         "nom": "Armure Dorée",
         "revente": 1500,
-        "cout": 519.15,
+        "cout": 511.95,
         "ing": "4 Lingots de pierre de Lune + 1 Lingot de fer +  1 Lingot de vif-argent + 3 Bandes de cuir"
     },
     {
@@ -1212,7 +1212,7 @@
         "mat": "altmer",
         "nom": "Bottes Elfique",
         "revente": 375,
-        "cout": 199.8,
+        "cout": 196.2,
         "ing": "2 Lingots de Pierre de Lune + 1 Lingot de fer + 1 Cuir + 2 Bandes de cuir"
     },
     {
@@ -1220,7 +1220,7 @@
         "mat": "altmer",
         "nom": "Casque Elfique",
         "revente": 375,
-        "cout": 199.05,
+        "cout": 195.45,
         "ing": "2 Lingots de Pierre de Lune + 1 Lingot de fer + 1 Cuir + 1 Bandes de cuir"
     },
     {
@@ -1228,7 +1228,7 @@
         "mat": "altmer",
         "nom": "Gantelets Elfique",
         "revente": 350,
-        "cout": 105.6,
+        "cout": 103.8,
         "ing": "1 Lingots de Pierre de Lune + 1 Lingot de fer + 1 Cuir + 2 Bandes de cuir"
     },
     {
@@ -1236,7 +1236,7 @@
         "mat": "altmer",
         "nom": "Bouclier Elfique",
         "revente": 500,
-        "cout": 385.2,
+        "cout": 378,
         "ing": "4 Lingots de Pierre de Lune + 1 Lingot de fer + 2 Bandes de cuir"
     },
     {
@@ -1244,7 +1244,7 @@
         "mat": "bosmer",
         "nom": "Armure Bosmer",
         "revente": 900,
-        "cout": 388.95,
+        "cout": 381.75,
         "ing": "4 Lingots de pierre de Lune + 1 Lingot de fer +  1 Cuir + 3 Bandes de cuir"
     },
     {
@@ -1252,7 +1252,7 @@
         "mat": "bosmer",
         "nom": "Bottes Bosmer",
         "revente": 375,
-        "cout": 199.8,
+        "cout": 196.2,
         "ing": "2 Lingots de Pierre de Lune + 1 Lingot de fer + 1 Cuir + 2 Bandes de cuir"
     },
     {
@@ -1260,7 +1260,7 @@
         "mat": "bosmer",
         "nom": "Capuche Bosmer",
         "revente": 375,
-        "cout": 199.05,
+        "cout": 195.45,
         "ing": "2 Lingots de Pierre de Lune + 1 Lingot de fer + 1 Cuir + 1 Bandes de cuir"
     },
     {
@@ -1292,7 +1292,7 @@
         "mat": "bosmer",
         "nom": "Gants Bosmer",
         "revente": 350,
-        "cout": 105.6,
+        "cout": 103.8,
         "ing": "1 Lingots de Pierre de Lune + 1 Lingot de fer + 1 Cuir + 2 Bandes de cuir"
     },
     {
@@ -1300,7 +1300,7 @@
         "mat": "bosmer",
         "nom": "Armure Bosmer en Plate",
         "revente": 1500,
-        "cout": 398.15,
+        "cout": 390.95,
         "ing": "4 Lingots de pierre de Lune + 1 Lingot de fer + 1 Lingot de Corindon + 1 Cuir + 3 Bandes de cuir"
     },
     {
@@ -1308,7 +1308,7 @@
         "mat": "bosmer",
         "nom": "Bottes Bosmer en Plate",
         "revente": 675,
-        "cout": 209,
+        "cout": 205.4,
         "ing": "2 Lingots de Pierre de Lune + 1 Lingot de fer + 1 Lingot de Corindon + 1 Cuir + 2 Bandes de cuir"
     },
     {
@@ -1316,7 +1316,7 @@
         "mat": "bosmer",
         "nom": "Casque Bosmer en Plate",
         "revente": 675,
-        "cout": 208.25,
+        "cout": 204.65,
         "ing": "2 Lingots de Pierre de Lune + 1 Lingot de fer + 1 Lingot de Corindon + 1 Cuir + 1 Bandes de cuir"
     },
     {
@@ -1324,7 +1324,7 @@
         "mat": "bosmer",
         "nom": "Gants Bosmer en Plate",
         "revente": 650,
-        "cout": 114.8,
+        "cout": 113,
         "ing": "1 Lingots de Pierre de Lune + 1 Lingot de fer + 1 Lingot de Corindon + 1 Cuir + 2 Bandes de cuir"
     },
     {
@@ -1332,7 +1332,7 @@
         "mat": "bosmer",
         "nom": "Armure Bosmer de la Chasse Sauvage",
         "revente": 25000,
-        "cout": 18482.85,
+        "cout": 18475.65,
         "ing": "4 Lingots de pierre de Lune + 4 Lingots de malachite +  1 Cuir + 3 Bandes de cuir"
     },
     {
@@ -1340,7 +1340,7 @@
         "mat": "bosmer",
         "nom": "Bottes Bosmer de la Chasse Sauvage",
         "revente": 12000,
-        "cout": 9243.3,
+        "cout": 9239.7,
         "ing": "2 Lingots de Pierre de Lune + 2 Lingots de malachite + 1 Cuir + 2 Bandes de cuir"
     },
     {
@@ -1348,7 +1348,7 @@
         "mat": "bosmer",
         "nom": "Casque Bosmer de la Chasse Sauvage",
         "revente": 6000,
-        "cout": 4717.35,
+        "cout": 4713.75,
         "ing": "2 Lingots de Pierre de Lune + 1 Lingot de malachite + 1 Cuir + 1 Bandes de cuir"
     },
     {
@@ -1356,7 +1356,7 @@
         "mat": "bosmer",
         "nom": "Gants Bosmer de la Chasse Sauvage",
         "revente": 12000,
-        "cout": 9149.1,
+        "cout": 9147.3,
         "ing": "1 Lingots de Pierre de Lune + 2 Lingots de malachite + 1 Cuir + 2 Bandes de cuir"
     },
     {
@@ -1364,7 +1364,7 @@
         "mat": "verre",
         "nom": "Casque en Verre",
         "revente": "À définir",
-        "cout": 9148.35,
+        "cout": 9146.55,
         "ing": "1 Lingot de Pierre de lune + 1 Cuir + 1 Bande de cuir + 2 Lingot de Malachite"
     },
     {
@@ -1372,7 +1372,7 @@
         "mat": "verre",
         "nom": "Armure en Verre",
         "revente": "À définir",
-        "cout": 18294.45,
+        "cout": 18290.85,
         "ing": "2 Lingot de Pierre de lune + 1 Cuir + 3 Bandes de cuir + 4 Lingot de Malachite"
     },
     {
@@ -1380,7 +1380,7 @@
         "mat": "verre",
         "nom": "Gants en Verre",
         "revente": "À définir",
-        "cout": 4623.9,
+        "cout": 4622.1,
         "ing": "1 Lingot de Pierre de lune + 1 Cuir + 2 Bandes de cuir + 1 Lingot de  Malachite"
     },
     {
@@ -1388,7 +1388,7 @@
         "mat": "verre",
         "nom": "Bottes en Verre",
         "revente": "À définir",
-        "cout": 9149.1,
+        "cout": 9147.3,
         "ing": "1 Lingot de Pierre de lune + 1 Cuir + 2 Bandes de cuir + 2 Lingot de Malachite"
     },
     {
@@ -1396,7 +1396,7 @@
         "mat": "verre",
         "nom": "Bouclier en Verre",
         "revente": "À définir",
-        "cout": 18196.5,
+        "cout": 18194.7,
         "ing": "1 Lingot de Pierre de lune + 2 Bandes de cuir + 4 Lingot de Malachite"
     },
     {
@@ -1444,7 +1444,7 @@
         "mat": "tissu",
         "nom": "Cape Ours Noir",
         "revente": 50,
-        "cout": 20,
+        "cout": 18.2,
         "ing": "1 Peau d'Ours + 1 Lingot d'or"
     },
     {
@@ -1452,7 +1452,7 @@
         "mat": "tissu",
         "nom": "Cape Ours Blanc",
         "revente": 50,
-        "cout": 20,
+        "cout": 18.2,
         "ing": "1 Peau d'Ours Blanc + 1 Lingot d'or"
     },
     {
@@ -1460,7 +1460,7 @@
         "mat": "tissu",
         "nom": "Cape Smilodon",
         "revente": 50,
-        "cout": 20,
+        "cout": 18.2,
         "ing": "1 Peau de Smilodon + 1 Lingot d'or"
     },
     {
@@ -1468,7 +1468,7 @@
         "mat": "tissu",
         "nom": "Cape Smilodon Blanc",
         "revente": 50,
-        "cout": 20,
+        "cout": 18.2,
         "ing": "1 Peau de Smilodon Blanc + 1 Lingot d'or"
     },
     {
@@ -1476,7 +1476,7 @@
         "mat": "tissu",
         "nom": "Cape Smilodon des Vallées",
         "revente": 100,
-        "cout": 40,
+        "cout": 38.2,
         "ing": "1 Peau de Smilodon des vallées+ 1 Lingot d'or"
     },
     {
@@ -1612,7 +1612,7 @@
         "mat": "colliers",
         "nom": "Collier d'Or",
         "revente": 50,
-        "cout": 15,
+        "cout": 13.2,
         "ing": "1 Lingot d'Or"
     },
     {
@@ -1620,7 +1620,7 @@
         "mat": "colliers",
         "nom": "Collier d'Or et de Diamant",
         "revente": "À définir",
-        "cout": 75,
+        "cout": 73.2,
         "ing": "1 Lingot d'Or + 1 Diamant Parfait"
     },
     {
@@ -1628,7 +1628,7 @@
         "mat": "colliers",
         "nom": "Collier d'Or et de Rubis",
         "revente": "À définir",
-        "cout": 75,
+        "cout": 73.2,
         "ing": "1 Lingot d'Or + 1 Rubis Parfait"
     },
     {
@@ -1636,7 +1636,7 @@
         "mat": "colliers",
         "nom": "Collier d'Or et d'Améthystes",
         "revente": "À définir",
-        "cout": 135,
+        "cout": 133.2,
         "ing": "1 Lingot d'Or + 2 Améthystes Parfaites"
     },
     {
@@ -1644,7 +1644,7 @@
         "mat": "colliers",
         "nom": "Collier d'Argent",
         "revente": 30,
-        "cout": 15,
+        "cout": 13.2,
         "ing": "1 Lingot d'Argent"
     },
     {
@@ -1652,7 +1652,7 @@
         "mat": "colliers",
         "nom": "Collier d'Argent et d'Améthyste",
         "revente": "À définir",
-        "cout": 75,
+        "cout": 73.2,
         "ing": "1 Lingot d'Argent + 1 Améthyste Parfait"
     },
     {
@@ -1660,7 +1660,7 @@
         "mat": "colliers",
         "nom": "Collier d'Argent et de Saphir",
         "revente": "À définir",
-        "cout": 75,
+        "cout": 73.2,
         "ing": "1 Lingot d'Argent + 1 Saphir Parfait"
     },
     {
@@ -1668,7 +1668,7 @@
         "mat": "colliers",
         "nom": "Collier d'Argent et de Grenats",
         "revente": "À définir",
-        "cout": 135,
+        "cout": 133.2,
         "ing": "1 Lingot d'Argent + 2 Grenats Parfaits"
     },
     {
@@ -1676,7 +1676,7 @@
         "mat": "anneaux",
         "nom": "Bagues d'Argent",
         "revente": 30,
-        "cout": 15,
+        "cout": 13.2,
         "ing": "1 Lingot d'Argent"
     },
     {
@@ -1684,7 +1684,7 @@
         "mat": "anneaux",
         "nom": "Bagues d'Argent et d'Améthyste",
         "revente": "À définir",
-        "cout": 35,
+        "cout": 33.2,
         "ing": "1 Lingot d'Argent + 1 Améthyste"
     },
     {
@@ -1692,7 +1692,7 @@
         "mat": "anneaux",
         "nom": "Bagues d'Argent et de Grenat",
         "revente": "À définir",
-        "cout": 35,
+        "cout": 33.2,
         "ing": "1 Lingot d'Argent + 1 Grenat"
     },
     {
@@ -1700,7 +1700,7 @@
         "mat": "anneaux",
         "nom": "Bagues d'argent et de Rubis",
         "revente": "À définir",
-        "cout": 35,
+        "cout": 33.2,
         "ing": "1 Lingot d'Argent + 1 Rubis"
     },
     {
@@ -1708,7 +1708,7 @@
         "mat": "anneaux",
         "nom": "Bagues d'Or",
         "revente": 50,
-        "cout": 15,
+        "cout": 13.2,
         "ing": "1 Lingot d'Or"
     },
     {
@@ -1716,7 +1716,7 @@
         "mat": "anneaux",
         "nom": "Bagues d'Or et d'Émeraude",
         "revente": "À définir",
-        "cout": 35,
+        "cout": 33.2,
         "ing": "1 Lingot d'Or + 1 Émeraude"
     },
     {
@@ -1724,7 +1724,7 @@
         "mat": "anneaux",
         "nom": "Bagues d'Or et de Diamant",
         "revente": "À définir",
-        "cout": 35,
+        "cout": 33.2,
         "ing": "1 Lingot d'Or + 1 Diamant"
     },
     {
@@ -1732,7 +1732,7 @@
         "mat": "anneaux",
         "nom": "Bagues d'Or et de Saphir",
         "revente": "À définir",
-        "cout": 35,
+        "cout": 33.2,
         "ing": "1 Lingot d'Or + 1 Saphir"
     },
     {
@@ -1740,7 +1740,7 @@
         "mat": "diadèmes",
         "nom": "Diadème d'Argent et de Saphir",
         "revente": "À définir",
-        "cout": 50,
+        "cout": 46.4,
         "ing": "2 Lingots d'Argent + 1 Saphir"
     },
     {
@@ -1748,7 +1748,7 @@
         "mat": "diadèmes",
         "nom": "Diadème d'Argent et de Pierre de Lune",
         "revente": 100,
-        "cout": 44,
+        "cout": 40.4,
         "ing": "2 Lingots d'Argent + 1 Pierre de lune"
     },
     {
@@ -1756,7 +1756,7 @@
         "mat": "diadèmes",
         "nom": "Diadème d'Or et de Rubis",
         "revente": "À définir",
-        "cout": 50,
+        "cout": 46.4,
         "ing": "2 Lingots d'Or + 1 Rubis"
     },
     {
@@ -1764,7 +1764,7 @@
         "mat": "diadèmes",
         "nom": "Diadème d'Or et d'Émeraude",
         "revente": "À définir",
-        "cout": 50,
+        "cout": 46.4,
         "ing": "2 Lingots d'Or + 1 Émeraude"
     },
     {
