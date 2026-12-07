@@ -1123,7 +1123,7 @@
         "cat": "Armure",
         "mat": "acier",
         "nom": "Bottes en Acier",
-        "revente": 85,
+        "revente": 80,
         "cout": 41.7,
         "ing": "1 Lingot fer + 3 Lingots acier + 2 Bandes de cuir"
     },
