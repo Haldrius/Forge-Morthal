@@ -1099,7 +1099,7 @@
         "cat": "Armure",
         "mat": "acier",
         "nom": "Casque en Acier",
-        "revente": 80,
+        "revente": 70,
         "cout": 30.6,
         "ing": "1 Lingot fer + 2 Lingots acier + 2 Bandes de cuir"
     },
@@ -1115,7 +1115,7 @@
         "cat": "Armure",
         "mat": "acier",
         "nom": "Gants en Acier",
-        "revente": 80,
+        "revente": 70,
         "cout": 30.6,
         "ing": "1 Lingot fer + 2 Lingots acier + 2 Bandes de cuir"
     },
@@ -1123,7 +1123,7 @@
         "cat": "Armure",
         "mat": "acier",
         "nom": "Bottes en Acier",
-        "revente": 90,
+        "revente": 85,
         "cout": 41.7,
         "ing": "1 Lingot fer + 3 Lingots acier + 2 Bandes de cuir"
     },
