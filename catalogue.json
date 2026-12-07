@@ -316,7 +316,7 @@
         "mat": "fer",
         "nom": "Arc Long",
         "revente": 20,
-        "cout": 7.7,
+        "cout": 6.1,
         "ing": "8 Petits Bois + 2 Bandes de Cuir + Cuir"
     },
     {
@@ -331,7 +331,7 @@
         "cat": "Arme",
         "mat": "fer",
         "nom": "Espadon en Fer",
-        "revente": 65,
+        "revente": 60,
         "cout": 29.1,
         "ing": "4 Lingots de Fer + 2 Bandes de Cuir"
     },
@@ -340,14 +340,14 @@
         "mat": "fer",
         "nom": "Flèche en Fer x80",
         "revente": 10,
-        "cout": 7.3,
+        "cout": 7.1,
         "ing": "Petit Bois + 1 Lingot de Fer"
     },
     {
         "cat": "Arme",
         "mat": "fer",
         "nom": "Hache d'arme en Fer",
-        "revente": 65,
+        "revente": 60,
         "cout": 29.1,
         "ing": "4 Lingots de Fer + 2 Bandes de Cuir"
     },
@@ -363,7 +363,7 @@
         "cat": "Arme",
         "mat": "fer",
         "nom": "Marteau en Fer",
-        "revente": 65,
+        "revente": 60,
         "cout": 29.85,
         "ing": "4 Lingots de Fer + 3 Bandes de Cuir"
     },
@@ -387,15 +387,15 @@
         "cat": "Arme",
         "mat": "acier",
         "nom": "Arc de Chasse",
-        "revente": 65,
-        "cout": 29.9,
+        "revente": 60,
+        "cout": 28.3,
         "ing": "2 Lingots d'acier + 8 Petits Bois + 2 Bandes de Cuir + Cuir"
     },
     {
         "cat": "Arme",
         "mat": "acier",
         "nom": "Dague en Acier",
-        "revente": 45,
+        "revente": 40,
         "cout": 18.75,
         "ing": "1 Lingot d'Acier + 1 Bandes de Cuir + 1 Lingot de Fer"
     },
@@ -403,7 +403,7 @@
         "cat": "Arme",
         "mat": "acier",
         "nom": "Espadon en Acier",
-        "revente": 140,
+        "revente": 130,
         "cout": 60.45,
         "ing": "4 Lingot d'Acier + 3 Bandes de Cuir + 2 Lingot de Fer"
     },
@@ -412,14 +412,14 @@
         "mat": "acier",
         "nom": "Flèche en Acier x80",
         "revente": 15,
-        "cout": 11.5,
+        "cout": 11.3,
         "ing": "1 Petit Bois + 1 Lingot d'Acier"
     },
     {
         "cat": "Arme",
         "mat": "acier",
         "nom": "Hache en Acier",
-        "revente": 80,
+        "revente": 70,
         "cout": 30.6,
         "ing": "2 Lingot d'Acier + 2 Bandes de Cuir + 1 Lingot de Fer"
     },
@@ -427,7 +427,7 @@
         "cat": "Arme",
         "mat": "acier",
         "nom": "Hache de guerre en Acier",
-        "revente": 130,
+        "revente": 110,
         "cout": 52.8,
         "ing": "4 Lingot d'Acier + 2 Bandes de Cuir + 1 Lingot de Fer"
     },
@@ -435,7 +435,7 @@
         "cat": "Arme",
         "mat": "acier",
         "nom": "Marteau en Acier",
-        "revente": 130,
+        "revente": 120,
         "cout": 53.55,
         "ing": "4 Lingot d'Acier + 3 Bandes de Cuir + 1 Lingot de Fer"
     },
@@ -443,7 +443,7 @@
         "cat": "Arme",
         "mat": "acier",
         "nom": "Masse en Acier",
-        "revente": 90,
+        "revente": 85,
         "cout": 40.95,
         "ing": "3 Lingot d'Acier + 1 Bandes de Cuir + 1 Lingot de Fer"
     },
@@ -451,7 +451,7 @@
         "cat": "Arme",
         "mat": "acier",
         "nom": "Épée en Acier",
-        "revente": 80,
+        "revente": 70,
         "cout": 29.85,
         "ing": "2 Lingot d'Acier + 1 Bandes de Cuir + 1 Lingot de Fer"
     },
@@ -475,7 +475,7 @@
         "cat": "Arme",
         "mat": "commun",
         "nom": "Hache d'arme Commun",
-        "revente": 80,
+        "revente": 70,
         "cout": 31.4,
         "ing": "3 Lingots fer + 1 Lingot de Corindon + 2 Bandes de cuir"
     },
@@ -483,7 +483,7 @@
         "cat": "Arme",
         "mat": "commun",
         "nom": "Hache Commun",
-        "revente": 50,
+        "revente": 45,
         "cout": 17.6,
         "ing": "1 Lingot fer + 1 Lingot de Corindon + 2 Bandes de cuir"
     },
@@ -491,7 +491,7 @@
         "cat": "Arme",
         "mat": "commun",
         "nom": "Épée Commun",
-        "revente": 50,
+        "revente": 45,
         "cout": 16.85,
         "ing": "1 Lingot de fer + 1 Lingot de corindon + 1 Bande de cuir"
     },
@@ -508,7 +508,7 @@
         "mat": "altmer",
         "nom": "Flèches Elfique",
         "revente": 100,
-        "cout": 92.8,
+        "cout": 92.6,
         "ing": "1 Petit bois + 1 Lingots de pierre de Lune"
     },
     {
@@ -612,7 +612,7 @@
         "mat": "orichalque",
         "nom": "Flèche Orc x20",
         "revente": "À définir",
-        "cout": 44.8,
+        "cout": 44.6,
         "ing": "1 Lingot d'orichalque + 1 Petit bois"
     },
     {
@@ -684,7 +684,7 @@
         "mat": "ébonite",
         "nom": "Flèche d'ébonite x20",
         "revente": "Sur commande",
-        "cout": 40008.8,
+        "cout": 40008.6,
         "ing": "1 Lingot d'Ébonite + 1 Petit bois"
     },
     {
@@ -804,7 +804,7 @@
         "mat": "verre",
         "nom": "Flèche de verre x20",
         "revente": "À définir",
-        "cout": 4525.6,
+        "cout": 4525.4,
         "ing": "1 Lingot de Malachite + 1 Petit bois"
     },
     {
